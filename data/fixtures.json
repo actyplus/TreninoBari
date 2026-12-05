@@ -1,21 +1,6 @@
 {
-  "verifiedAt": "2026-12-04T09:55:00+01:00",
+  "verifiedAt": "2026-12-05T19:10:00+01:00",
   "fixtures": [
-    {
-      "id": "2026-12-05-inter-u23-bari",
-      "home": "Inter U23",
-      "away": "Bari",
-      "kickoff": "2026-12-05T14:30:00+01:00",
-      "source": "https://www.sscalciobari.it/it/news/7589-interu23bari-info-biglietti-settore-ospiti/",
-      "competition": "Serie C",
-      "coverage": {
-        "access": "paid",
-        "provider": "Sky, Sky Go e NOW",
-        "source": "https://www.inter.it/it/notizie/inter-u23-bari-guida-biglietti-serie-c-2026-27",
-        "sourceName": "Inter · guida ufficiale alla gara",
-        "confirmedAt": "2026-12-04T09:55:00+01:00"
-      }
-    },
     {
       "id": "2026-12-13-bari-monopoli",
       "home": "Bari",
